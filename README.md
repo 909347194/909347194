@@ -10,7 +10,8 @@
 
 <a href="mailto:honeyjiaqi@outlook.com"><img src="https://img.shields.io/badge/honeyjiaqi@outlook.com-2F5D50?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
 <a href="https://www.abstractworld.space"><img src="https://img.shields.io/badge/TutorAgent-在线体验-C4611F?style=flat-square&logo=googlechrome&logoColor=white" alt="TutorAgent"></a>
-<img src="https://img.shields.io/github/followers/909347194?style=flat-square&color=2F5D50" alt="Followers">
+<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F909347194&query=%24.public_repos&label=Repos&color=2F5D50&style=flat-square" alt="Repos">
+<img src="https://img.shields.io/github/followers/909347194?label=Followers&style=flat-square&color=2F5D50" alt="Followers">
 
 </div>
 
@@ -38,10 +39,16 @@
 
 <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/PostGIS-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostGIS">
+<img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector">
 <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis">
 <img src="https://img.shields.io/badge/ROS_2-22314E?style=flat-square&logo=ros&logoColor=white" alt="ROS 2">
 <img src="https://img.shields.io/badge/CasADi-1F6FEB?style=flat-square&logo=mathworks&logoColor=white" alt="CasADi">
+
 <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/pnpm-F69220?style=flat-square&logo=pnpm&logoColor=white" alt="pnpm">
+<img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=astral&logoColor=white" alt="uv">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux">
 
 </div>
 
@@ -51,7 +58,7 @@
 
 | 项目 | 说明 | 关键词 |
 | :-- | :-- | :-- |
-| **[ST-Risk-For-UAV](https://github.com/909347194/ST-Risk-For-UAV)** | 无人机时空风险评估与任务分配系统 · Monorepo，Agent 编排 + 算法服务 + 可视化前端 | `Vue3` `NestJS` `FastAPI` `PostGIS` |
+| **[ST-Risk-For-UAV](https://github.com/909347194/ST-Risk-For-UAV)** | 无人机时空风险评估与任务分配系统 · Monorepo：Agent 编排 + 算法服务 + 可视化前端 | `Vue3` `NestJS` `FastAPI` `PostGIS` |
 | **[06project-for-uav](https://github.com/909347194/06project-for-uav)** | 多无人机双算法库：同巢任务分配 + RRT/CasADi 航段规划，以数据契约对接 | `Python` `CasADi` `RRT` |
 | **[Risk-Path](https://github.com/909347194/Risk-Path)** | 两阶段路径规划与空中走廊设计：EDA 全局寻路 + 成本感知 A\*，出版级三维可视化 | `EDA` `A*` `Voxel` |
 | **[TutorAgent](https://github.com/909347194/TutorAgent)** | AI 教育匹配平台：工具不返回文本，返回结构化 UI Action 驱动前端渲染 | `Agent` `Vue3` `DeepSeek` |
@@ -61,12 +68,5 @@
 ---
 
 <div align="center">
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=909347194&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&title_color=2F5D50&icon_color=C4611F&text_color=6A737D&bg_color=00000000" alt="GitHub Stats">
-<img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=909347194&layout=compact&hide_border=true&langs_count=8&title_color=2F5D50&text_color=6A737D&bg_color=00000000" alt="Top Languages">
-
-<br>
-
 <sub>保持好奇，保持严谨 —— 让每一条航迹都有据可依。</sub>
-
 </div>
