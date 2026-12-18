@@ -8,8 +8,8 @@
 
 <br>
 
-<a href="mailto:honeyjiaqi@outlook.com"><img src="https://img.shields.io/badge/honeyjiaqi@outlook.com-2F5D50?style=flat-square&logo=maildotru&logoColor=white" alt="Email"></a>
-<a href="https://www.abstractworld.space"><img src="https://img.shields.io/badge/TutorAgent-在线体验-C4611F?style=flat-square&logo=googlechrome&logoColor=white" alt="TutorAgent"></a>
+<a href="mailto:honeyjiaqi@outlook.com"><img src="https://img.shields.io/badge/honeyjiaqi@outlook.com-2F5D50?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://www.abstractworld.space"><img src="https://img.shields.io/badge/TutorAgent-%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-C4611F?style=flat-square&logo=googlechrome&logoColor=white" alt="TutorAgent"></a>
 <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F909347194&query=%24.public_repos&label=Repos&color=2F5D50&style=flat-square" alt="Repos">
 <img src="https://img.shields.io/github/followers/909347194?label=Followers&style=flat-square&color=2F5D50" alt="Followers">
 
