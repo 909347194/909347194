@@ -9,9 +9,6 @@
 <br>
 
 <a href="mailto:honeyjiaqi@outlook.com"><img src="https://img.shields.io/badge/honeyjiaqi@outlook.com-2F5D50?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
-<a href="https://www.abstractworld.space"><img src="https://img.shields.io/badge/TutorAgent-%E5%9C%A8%E7%BA%BF%E4%BD%93%E9%AA%8C-C4611F?style=flat-square&logo=googlechrome&logoColor=white" alt="TutorAgent"></a>
-<img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2F909347194&query=%24.public_repos&label=Repos&color=2F5D50&style=flat-square" alt="Repos">
-<img src="https://img.shields.io/github/followers/909347194?label=Followers&style=flat-square&color=2F5D50" alt="Followers">
 
 </div>
 
@@ -19,12 +16,15 @@
 
 ### 🔭 在研究什么
 
-围绕**城市低空无人机安全**一条主线，从风险建模一路做到工程落地：
+城市里楼高、人多、风乱，无人机却要穿城而过。我做的事可以概括成一句话：**先算清哪里危险，再决定谁去哪、怎么飞。**
 
-- **风险评估** — 建筑遮挡 · 人口密度 · 气象扰动 → 三维体素 / 四维时空风险场
-- **任务分配** — 滚动时域下的多机巢选择性分配（DMDE + 修复链 + 局部优化）
-- **路径规划** — EDA 宏观寻路 → 走廊掩码 → TD-CostA\* 精修；RRT 多初值 + CasADi/IPOPT 轨迹优化
-- **系统工程** — 算法库与业务系统解耦，以数据契约（ENU 坐标 / `frame_hash`）对接
+- **把城市算成一张"危险性地图"** —— 高楼既挡视线也挡风，人口密度决定坠落后的后果，风雨让同一条航线在不同时段判若两人。把建筑高度、人口栅格、气象数据对齐到同一套三维网格，为每个格子算出碰撞概率、坠落伤人风险与噪声成本，得到一张随时间变化的城市低空风险场。
+
+- **决定谁去哪、从哪个机巢起飞** —— 按滚动时域一段段地分配，不等"信息全齐了"再规划；用分布估计算法（DMDE）解这个组合优化，再用修复链和局部优化，把解修成真正满足续航与容量约束的可行解。
+
+- **决定具体怎么飞** —— 先粗后细：EDA 在风险场里大范围探索该往哪走，把优秀种群聚成一条空中走廊，把搜索空间从整座城市压成一条管道；再在走廊内用带时间推进的 A\* 逐格精修。单条航段交给 RRT 多初值 + CasADi/IPOPT，直接优化到最短飞行时间。
+
+- **让算法真的能用** —— 打包成可独立安装、可单独上线的库，业务系统只按数据契约调用：同一套 ENU 米制坐标、同一个 `frame_hash`、同一份 `world.json`。换场景只换数据，不动代码。
 
 ### 🧰 技术栈
 
