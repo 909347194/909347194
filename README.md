@@ -2,7 +2,7 @@
 
 ### Hi, I'm SweetTea 👋
 
-**Path Planning · 城市低空 · 多无人机调度分配 · 路径与航迹规划**
+**城市低空 · 多无人机调度分配 · 路径与航迹规划**
 
 <sub>让多架无人机在城市里飞得安全，也飞得划算。</sub>
 
@@ -13,6 +13,23 @@
 </div>
 
 ---
+
+### 🛠 工程技术
+
+**目标岗位**：无人机决策规划 / 多机协同算法工程师 —— 任务分配、路径规划、轨迹优化。  
+中国地质大学（武汉）· 地图学与地理信息系统 硕士在读（2025–2028），本科地理信息科学。
+
+| 能力 | 内容 |
+| :-- | :-- |
+| 语言与环境 | Python · C++ · JavaScript · ROS 2 · Linux |
+| 全局规划 | Dijkstra · A\* · D\* Lite · PRM · Visibility / Voronoi 路图 · RRT · PSO |
+| 局部规划与避障 | DWA（DWB）· APF · Bug 系列 |
+| 覆盖与状态空间 | 牛耕 / 螺旋 / 波纹覆盖 · State Lattice · 时间维栅格搜索 |
+| 状态估计 | EKF（卡尔曼滤波原理） |
+| 空间数据 | OSM / DEM 建图 · 三维栅格 · PostGIS |
+| 服务与部署 | FastAPI · NestJS · Docker · GitHub Actions |
+
+**在补**：SLAM Mapping、实机飞控（暂空）。
 
 ### 🔭 在研究什么
 
